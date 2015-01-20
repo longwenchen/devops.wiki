@@ -3,7 +3,7 @@ Centos 6.x 自带的 python 版本为 2.6.x，目前 python 主线版本为 2.7�
 安装必需的开发包    
 `yum groupinstall -y development`
 或
-`yum groupinstall -y 'development tools'`
+    `yum groupinstall -y 'development tools'`
 
 安装附加的软件包
 `yum install -y zlib-dev openssl-devel sqlite-devel bzip2-devel`
