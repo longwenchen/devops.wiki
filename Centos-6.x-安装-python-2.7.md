@@ -8,12 +8,15 @@ Centos 6.x 自带的 python 版本为 2.6.x，目前 python 主线版本为 2.7�
 安装附加的软件包    
 `yum install -y zlib-dev openssl-devel sqlite-devel bzip2-devel`
 
-下载 python 源码
+下载 python 源码    
+`wget https://www.python.org/ftp/python/2.7.9/Python-2.7.9.tar.xz`
+解压    
+`xz -d Python-2.7.9.tar.xz`
+`tar cfv Python-2.7.9.tar`
 
-解压
 生成配置文件
 默认文件安装在 /usr/local.    
-`./configure --prefix=/usr/local  `  
+`./configure --prefix=/usr/local`
 编译和安装    
 `make && make altinstall`
 安装 pip    
