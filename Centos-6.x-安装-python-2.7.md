@@ -11,20 +11,20 @@ Centos 6.x 自带的 python 版本为 2.6.x，目前 python 主线版本为 2.7�
 下载 python 源码    
 `wget https://www.python.org/ftp/python/2.7.9/Python-2.7.9.tar.xz`    
 解压    
-`xz -d Python-2.7.9.tar.xz`
+`xz -d Python-2.7.9.tar.xz`    
 `tar cfv Python-2.7.9.tar`
 
 生成配置文件
 默认文件安装在 /usr/local.    
-`./configure --prefix=/usr/local`
+`./configure --prefix=/usr/local`    
 编译和安装    
-`make && make altinstall`
+`make && make altinstall`    
 安装 pip    
-`python2.7 get-pip.py`
+`python2.7 get-pip.py`    
 
 安装 virtualenv    
-`pip install virtualenv`
+`pip install virtualenv`    
 
-本文参考：
+本文参考：    
 https://pip.pypa.io/en/latest/installing.html
 https://www.digitalocean.com/community/tutorials/how-to-set-up-python-2-7-6-and-3-3-3-on-centos-6-4
