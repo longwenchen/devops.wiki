@@ -19,7 +19,8 @@ Centos 6.x 自带的 python 版本为 2.6.x，目前 python 主线版本为 2.7�
 `./configure --prefix=/usr/local`    
 编译和安装    
 `make && make altinstall`    
-安装 pip    
+安装 pip   
+`wget https://bootstrap.pypa.io/get-pip.py`    
 `python2.7 get-pip.py`    
 
 安装 virtualenv    
